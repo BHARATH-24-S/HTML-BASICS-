@@ -1,25 +1,132 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>my first project on html</title>
+        <title>technovate 2026</title>
         <style>
-            img{
-                width: 200px;
-                border-radius: 50px;
-                float:left;
-                margin-right: 20px ;
+            body {
+               background-color: #01010b;
+               margin:0;
+               font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
             }
-            p.k{
-                font-weight: bold;
+            header{
+                background-color: #00030c;
+                color:white;
+                text-align: center;
+                padding: 25px;
+            }
+            nav{
+                background-color: #2563eb;
+                padding:12px;
+                text-align: right;
+            }
+            nav a{
+                color:white;
+                text-decoration: none;
+                margin: 15px;
+            }
+            .container{
+                width:80%;
+                margin: 20px auto;
+              
+            }
+            .section{
+                background-color: rgb(12, 169, 247);
+                padding: 20px;
+                margin-bottom: 20px;
+                border-radius: 10px;
+            }
+            h2{
+                color:#e80f30;
+            }
+            input,select{
+                width:95%;
+                padding:10px;
+                margin:8px 0;
+                border:1px solid #ccc;
+                border-radius: 5px;
+            }
+            input[type="radio"]{
+                width:auto;
+            }
+            button{
+                background-color: #2563eb;
+                color:rgb(229, 8, 8);
+                padding:12px 20px;
+                border:none;
+                border-radius: 5px;
+                cursor:pointer
+            }
+            button:hover{
+                background-color: #172554;
+            }
+            footer{
+                background-color: #172554;
+                color:white;
+                text-align: center;
+                padding: 15px;
             }
         </style>
-        <body>
-            <img src="C:\Users\SukuBharath\Desktop\SBR\images\id card.jpeg">
-            <p class="k">iam bharathraj</p>
-            <p>i love to work </p>
-            <a href="https://www.auegov.ac.in/" target="_blank">cegoc</a>
-            <a href="#">top</a>
-            <a href="mailto:wiorhguierhg@gmail.com">mail</a>
-        </body>
     </head>
+    <body>
+        <header>
+            <h1>TECHOVATE 2026</h1>
+            <p>technology meets</p>
+        </header>
+        <nav>
+            <a href="#home">home</a>
+            <a href="#events">events</a>
+            <a href="#about">about</a>
+            <a href="#register">register</a>
+        </nav>
+        <div class="container">
+            <section class="section" id="home">
+                <h2>welocome to technovate</h2>
+                <p style="color: #f2f5fa;"> Join our technical symposium and showcase
+                your innovative ideas and technical skills.
+            </p>
+            </section>
+            <section class="section" id="events">
+                <h2>Event Details</h2>
+            <p>Date: 20 December 2026</p>
+            <p>Venue: College Auditorium</p>
+            <p>Time: 9 AM onwards</p>
+            </section>
+            <section class="section" id="about">
+                <h2>About Us</h2>
+            <p>
+                TECHNOVATE is a technical event conducted
+                to encourage creativity and innovation.
+            </p>
+            </section>
+            <section class="section" id="register">
+                <h2>student registration</h2>
+                <form>
+                    <label>name</label>
+                    <input type="text" placeholder="enter your name" required>
+                    <label>reg no</label>
+                    <input type="number" placeholder="enter roll no" required>
+                    <label>dept</label>
+                    <select required>
+                        <option value="">select dept</option>
+                        <option>CSE</option>
+                         <option>IT</option>
+                        <option>ECE</option>
+                        <option>EEE</option>
+                    </select>
+                    <label>gender</label><br>
+                    <input type="radio" name="gender" value="MALE" required>
+                    MALE
+                    <input type="radio" name="gender" value="Female">
+                     Female
+                <br><br>
+                <button type="submit">register</button>
+                </form>
+            </section>
+        </div>
+        <footer>
+                  <p>Contact: technovate@college.edu</p>
+        <p>Copyright 2026 TECHNOVATE</p>
+        </footer>
+    </body>
 </html>
